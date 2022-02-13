@@ -1,5 +1,3 @@
-# Portals
-
 STB-Proxy allows you to add multiple portal:mac accounts.
 
 ### Name
