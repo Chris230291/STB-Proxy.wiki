@@ -1,5 +1,3 @@
-# Playlist Editor
-
 ### Enable
 Only enabled channels will show in your client of choice.
 
