@@ -1,4 +1,3 @@
-# Settings
 All settings can be reverted to their default values. Don't forget to save any changes.
 
 ### FFmpeg Command
